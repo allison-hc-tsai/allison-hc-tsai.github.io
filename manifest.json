@@ -1,0 +1,10 @@
+{
+  "name": "Allison.EU 旅行記帳本",
+  "short_name": "旅行記帳",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0E1A2B",
+  "theme_color": "#0E1A2B",
+  "lang": "zh-Hant"
+}
